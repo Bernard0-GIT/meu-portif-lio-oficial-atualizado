@@ -1,0 +1,207 @@
+:root{
+    --main-color: #470000;
+    --black: #13131a;
+    --bg: #000000;
+    --border: 0.1rem solid rgba(255,255,255,0.3);
+    font-size: 10px;
+} 
+
+* { 
+    padding: 0;
+    margin: 0;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: 0.2s linear;
+    font-family: "Roboto", sans-serif;
+}
+
+body {
+    background-color: var(--bg);
+}
+
+section {
+    padding: 3rem 2rem;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.logo {
+    font-size: 2.5rem;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 99;
+    border-bottom: var(--border);
+    background-color:#420000;
+    padding: 2px;
+}
+
+.header section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+
+.navbar a { 
+    margin: 0 1rem;
+    font-size: 1.8rem;
+    color: #ffffff;
+}
+
+.navbar a:hover {
+    color: black;
+    border-bottom: 0.1rem solid var(--main-color);
+    padding-bottom: 0.5rem;
+   
+}
+
+.perfil {
+    margin-left: 20px;
+    border: solid 2px #420000 ;
+    border-radius: 10px;
+}
+
+img {
+
+    border: solid 2px #420000 ;
+    border-radius: 10px;
+}
+
+.icons img {
+    margin: 1rem;
+    cursor: pointer;
+}
+
+.icons img:hover {
+    width: 40px;
+    height: 40px; 
+}
+
+.home-container {
+    background: url("./img/WhatsApp Image 2025-10-27 at 16.17.25.jpeg"); 
+    background-position: center;
+    background-size: cover;
+}
+
+.home-container section {
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.home-container .content {
+    max-width: 60rem;
+}
+
+.content h3 {
+    color: #fff;
+    font-size: 6rem;
+}
+.content p {
+    color: #ffffff;
+    font-size: 2rem;
+    font-weight: 100;
+    line-height: 1.8;
+    padding: 1rem 0;
+}
+
+
+.title {
+    font-size: 4rem;
+    color: var(--main-color);
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 4rem;
+    }
+
+.title span {
+    color: #fff;
+    text-transform: uppercase;
+}
+.about .row { 
+    display: flex;
+    align-items: center;
+    background-color: var(--black);
+    gap: 1.5rem;
+}
+
+.about .row .content {
+    padding: 2rem;
+}
+.about .row .content h3 {
+    font-size: 3rem;
+    color: #420000;
+}
+
+p {
+    color: rgb(255, 252, 252);
+}
+
+.about .row .content p {
+    font-size: 1.6rem;
+    color: #ffffff;
+    padding: 1rem 0;
+    line-height: 1.8; 
+}
+
+.menu .box-container {
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 1.5rem;
+}
+
+.menu .box-container .box {
+    text-align: center;
+    border: var(--border);
+    padding: 5rem;
+    cursor: pointer;
+}
+
+.menu .box-container .box img {
+    height: 10rem;
+    align-items: center;
+}
+
+.menu .box-container .box h3  {
+    color: #ffffff;
+    font-size: 2rem;
+    padding: 1rem 0;
+}
+
+.menu .box-container .box:hover  {
+    background-color: #ffffff;
+}
+
+.menu .box-container .box:hover > * {
+    color: var(--black);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    
+    
+
+
+
+
+
